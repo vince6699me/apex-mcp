@@ -1,0 +1,20 @@
+# Core
+fastmcp>=0.2.0
+pydantic>=2.0
+numpy>=1.24
+pandas>=2.0
+requests>=2.31
+python-dotenv>=1.0
+yfinance>=0.2
+websockets>=12.0
+aiohttp>=3.9
+ta>=0.11
+python-dateutil>=2.8
+flask>=2.0
+
+# Development
+pytest>=7.4
+pytest-asyncio>=0.21
+black>=23.0
+ruff>=0.1
+mypy>=1.5
